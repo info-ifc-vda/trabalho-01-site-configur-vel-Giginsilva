@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/music.js"></script>
+  <link rel="shortcut icon" href="favicon/favicon-16x16.png" type="image/x-icon">
+  <title class="dark-font">Info music</title>
+</head>
+
+<body>
+  <nav class="navbar minha-nav-footer nav-light-color">
+    <div class="container-fluid">
+      <H1>Info music</H1>
+    </div>
+  </nav>
+  <main id="cor" class="bg-color-light">
+    <section id="Info" class="p-4 ">
+      <h3>Origem do Info music</h3>
+      <container>
+      <div class="d-flex container gap-5 py-2">
+        <p class="flex-fill">
+          O site Info Music surgiu da ideia de criar um espaço dedicado a
+          compartilhar informações sobre música de forma simples e acessível. O
+          objetivo é reunir curiosidades, estilos musicais, biografias de
+          artistas e novidades do mundo da música, facilitando o acesso a quem
+          gosta de aprender mais sobre esse universo. A criação do site envolveu
+          pesquisa sobre conteúdos relevantes, organização das informações e
+          desenvolvimento de uma interface amigável, tornando a experiência do
+          usuário agradável e intuitiva. Assim, o Info Music se tornou um ponto
+          de encontro para quem quer se informar e se divertir com o mundo da
+          música.
+        </p>
+        <img class=" rounded flex-fill" src="img/Laufey_-_Bewitched.png" width="" alt="">
+      </div>
+    </container>
+    </section>
+    <section id="Galery">
+      <h3 class="m-4">Galeria</h3>
+      <div class="carousel-container rounded">
+        <div class="carousel-slide" id="slider">
+          <img src="img/yves_artistimage_SoftErrorX-1170x780.jpg" alt="Foto 1">
+          <img src="img/crossed-arms-tyler-the-creator-wblhpk6nmd9v4bbu.jpg" alt="Foto 2">
+          <img src="img/1765754244731-laufey-june24-L.jpg" alt="Foto 3">
+          <img src="img/conheca-a-banda-japonesa-babymetal-que-lanca-novo-album-em-breve.jpg" alt="Foto 4">
+        </div>
+        <button class="btn prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="btn next" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+    </section>
+  </main>
+  
+  <footer class="minha-nav-footer nav-light-color">
+    <h3 class="p-4">Interação</h3>
+    <div class="d-flex justify-content-center">
+    <button onclick="alterarCor()" id="botao1" class="m-2 bg-color-light rounded">Modo Escuro</button>
+    <div class="controles-fonte">
+    <button onclick="alterarFonte(2)" id="botao2" class="m-2 bg-color-light rounded">Aumentar Fonte</button>
+    <button onclick="alterarFonte(-2)" id="botao3" class="bg-color-light rounded">Diminuir Fonte</button>
+  </div>
+</div>
+  </footer>
+</body>
+
+</html>
